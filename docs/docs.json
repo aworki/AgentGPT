@@ -49,6 +49,7 @@
           {
             "group": "Developers",
             "pages": [
+              "developers/development",
               "developers/api-keys",
               "developers/sdk",
               "developers/file-downloads"

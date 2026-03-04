@@ -1,0 +1,73 @@
+---
+title: Docs Development
+---
+
+This page explains how to update the Reworkd documentation site at [docs.reworkd.ai](https://docs.reworkd.ai).
+
+## What this site uses
+
+Our docs site is built with [Mintlify](https://mintlify.com/), a documentation framework that uses Markdown/MDX files and a `docs.json` config file for navigation.
+
+## Run docs locally
+
+1. Install dependencies for Mintlify CLI (if you do not already have it):
+
+```bash
+npm i -g mintlify
+```
+
+2. Move into the docs directory:
+
+```bash
+cd docs
+```
+
+3. Start the local docs server:
+
+```bash
+mintlify dev
+```
+
+4. Open the local URL printed in your terminal (typically `http://localhost:3000`).
+
+## Update an existing page
+
+1. Open the matching `.mdx` file in `docs/` (for example `docs/developers/sdk.mdx`).
+2. Edit the page content.
+3. Save and verify changes in the local Mintlify preview.
+4. Commit with a docs-focused commit message.
+
+## Create a new page
+
+1. Add a new `.mdx` file under the appropriate section in `docs/`.
+2. Add frontmatter with a title:
+
+```mdx
+---
+title: My New Page
+---
+```
+
+3. Register the page in `docs/docs.json` under the correct navigation group.
+4. Run `mintlify dev` and confirm the new page appears in the sidebar.
+
+## What we want documented
+
+When adding or improving docs, prioritize:
+
+- Product capabilities and limits
+- End-to-end usage flows
+- API behavior and examples
+- Common troubleshooting paths
+- Developer setup and contribution steps
+
+## Need docs added or improved?
+
+Please open a GitHub issue in this repository and describe:
+
+- What page/content is missing
+- Why it is needed
+- Who it helps (new users, existing users, developers)
+- Any examples/screenshots that clarify the request
+
+A clear docs issue is the fastest path to getting documentation updated.
